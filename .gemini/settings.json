@@ -1,0 +1,14 @@
+{
+  "experimental": {
+    "subagents": true
+  },
+  "coreTools": [
+    "read_file",
+    "write_file",
+    "list_directory",
+    "search_files",
+    "shell",
+    "google_web_search"
+  ]
+}
+

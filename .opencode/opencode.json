@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode/deepseek-v4-flash-free",
+  "provider": {
+    "opencode": {
+      "name": "OpenCode Zen",
+      "apiKey": "sk-1YKgQoONiTpxHKjngao3N0mgxExvu6JROlPdJXzRg0zSCY0xwfuCySGlHd7qG9e9"
+    }
+  },
+  "permissions": {
+    "allow": ["read_file", "edit_file", "create_file", "bash", "search_files"]
+  }
+}
